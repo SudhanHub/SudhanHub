@@ -87,7 +87,7 @@ More exciting projects coming soon!
 I'm always excited to connect with fellow learners, developers, and AI enthusiasts.
 
 - 💻 GitHub: [My GitHub Profile](https://github.com/SudhanHub)
-- 💼 LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)
+- 💼 LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/sudhan-d-2a4b603b8)
 
 ---
 
